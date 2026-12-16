@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc18030c-66a2-41ac-a817-ea616a89c747">
+  <producedTypes>
+    <objectType typeId="2607918e-ee34-42e8-88ca-86575a0cf489" valueTypeId="9db85dc4-0aee-4041-9663-826f57594311"/>
+    <refType typeId="26233aa9-c59c-44d8-a0c4-ab8f8a9d7fb2" valueTypeId="743405d3-70dd-4320-baf2-94e3b5f47ab0"/>
+    <selectionType typeId="7112360a-9704-4b31-a931-b9f8072e5417" valueTypeId="6da340d5-8d4d-4d0b-9a13-9bf56c06241f"/>
+    <listType typeId="a680e035-b54d-4cd4-87bf-3b1df448d03f" valueTypeId="968f820d-cb01-4592-a09a-2fc2b7dfe725"/>
+    <managerType typeId="13600ba0-0696-4dcb-90d8-8f1638191993" valueTypeId="51dbc274-4991-4ef9-86ab-68fd55243088"/>
+  </producedTypes>
+  <name>НакоплениеДенег</name>
+  <synonym>
+    <key>ru</key>
+    <value>Накопление денег</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.НакоплениеДенег.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
