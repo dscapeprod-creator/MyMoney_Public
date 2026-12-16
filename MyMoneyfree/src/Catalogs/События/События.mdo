@@ -93,6 +93,24 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="6dcf91ec-5d67-47a6-be73-911773c4a854">
+    <name>Реквизит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <tabularSections uuid="89451951-b744-475b-b07d-30dda93716fa">
     <producedTypes>
       <objectType typeId="406c37e6-677e-4474-9c51-a5ca2d390286" valueTypeId="c3ec03c6-d12f-4b22-bed9-9a02c75ab903"/>
